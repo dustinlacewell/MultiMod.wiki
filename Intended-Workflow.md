@@ -7,3 +7,8 @@ To make a mod:
 
 - Drop the precompiled ModTool DLLs into Unity project
 - Run editor tool to export mod
+
+Running a mod:
+
+- Drop MultiMod.dll into $ROR2/BepInEx/plugins/MultiMod/
+- Drop exported mod into $ROR2/BepInEx/plugins/MultiMod/mods/
